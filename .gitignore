@@ -1,0 +1,19 @@
+# Fichiers compilés Maven
+target/
+out/
+
+# Base de données (données locales, ne pas partager)
+*.db
+*.sqlite
+
+# IntelliJ IDEA
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/shelf/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
